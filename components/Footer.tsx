@@ -72,9 +72,20 @@ const Footer = () => {
         </div>
         
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-sm text-muted-foreground mb-4 md:mb-0">
-            © 2025 Monthly Club. All rights reserved.
-          </p>
+          <div className="text-sm text-muted-foreground mb-4 md:mb-0 space-y-1 text-center md:text-left">
+            <p>© 2025 Monthly Club. All rights reserved.</p>
+            <p>
+              Built by{" "}
+              <a
+                href="https://elara.works"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-primary transition-colors"
+              >
+                Elara Works
+              </a>
+            </p>
+          </div>
           <div className="flex space-x-6 text-sm">
             <a 
               href="https://instagram.com/monthlyclubhq" 
